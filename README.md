@@ -26,3 +26,7 @@ Background Color Changer is a simple and interactive web application that allows
 Shivam Yadav
 
 **Project Type:** Frontend Development Project
+
+## 🌐 Live Demo
+
+[View Background Color Changer](https://bg-color-chang.netlify.app/)
